@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Dawit Shibru
 
-### Full-Stack Developer | MERN | Flutter | DevOps | AI Enthusiast
+### Full-Stack Developer | MERN | Flutter | AI Enthusiast
 
 I’m a **Full-Stack Developer** focused on building modern, scalable, and practical software solutions.
 
