@@ -1,106 +1,316 @@
-# 💫 About Me:
+<div align="center">
 
-<h2>👋 Hi, I'm Dawit Shibru</h2>
+# 👋 Hi, I'm Dawit Shibru
 
-I'm a **Full-Stack Developer** and passionate about building modern, scalable, and AI-powered applications. I enjoy solving real-world problems through technology and continuously learning new tools and frameworks.
+### Full-Stack Developer | MERN | Flutter | DevOps | AI Enthusiast
 
-<h2>🚀 What I Do</h2>
+I’m a **Full-Stack Developer** focused on building modern, scalable, and practical software solutions.
 
-* 🌐 Build responsive web applications with modern JavaScript frameworks.
-* 📱 Develop cross-platform mobile applications with Flutter.
-* ⚙️ Create RESTful APIs and backend systems using Node.js and Express.
-* 🗄️ Design and manage databases with MongoDB and PostgreSQL.
-* 🤖 Explore AI, OCR, and computer vision to develop intelligent solutions.
-* ☁️ Deploy applications using modern cloud platforms and DevOps practices.
+I enjoy turning real-world problems into reliable applications using **JavaScript, React, Node.js, Express, MongoDB, PostgreSQL, Flutter, Docker, and Linux**.
 
-<h2>💻 Tech Stack</h2>
+Currently, I’m expanding my skills in **DevOps, cloud deployment, CI/CD, system design, and AI integration**.
 
-<h3>Frontend</h3>
+</div>
 
-* HTML5
-* CSS3
-* JavaScript (ES6+)
+---
+
+## 🚀 About Me
+
+* 💻 Full-Stack Developer building web and mobile applications
+* 🌐 Experienced with **React, Vite, Next.js, Node.js, and Express**
+* 📱 Building cross-platform applications with **Flutter & Dart**
+* 🗄️ Working with **MongoDB, PostgreSQL, and SQL**
+* 🐳 Learning and applying **Docker & Docker Compose**
+* 🌐 Working with **Nginx, reverse proxies, and production deployment**
+* 🐧 Working with **Linux/Ubuntu and server environments**
+* ⚙️ Using **PM2** for Node.js application management
+* 🔐 Working with **REST APIs, JWT authentication, environment variables, and security concepts**
+* 🚀 Deploying applications using platforms such as **Render, Vercel, and Netlify**
+* 🤖 Exploring **AI, OCR, and computer vision**
+* 🔄 Learning **CI/CD and GitHub Actions**
+* 🏗️ Interested in **system design and software architecture**
+
+---
+
+## 🛠️ What I Build
+
+### 🌐 Web Applications
+
+I build full-stack web applications with modern technologies, including:
+
 * React
-* Tailwind CSS
-* Bootstrap
-* Vite
-* Framer Motion
-
-<h3>Backend</h3>
-
+* Next.js
 * Node.js
 * Express.js
 * REST APIs
-* JWT Authentication
+* MongoDB
+* PostgreSQL
+* Tailwind CSS
+* Bootstrap
 
-<h3>Mobile</h3>
+### 📱 Mobile Applications
+
+I develop cross-platform mobile applications using:
 
 * Flutter
 * Dart
+* REST API integration
+* Authentication
+* Backend integration
 
-<h3>Databases</h3>
+### ⚙️ Backend & APIs
 
-* MongoDB
-* PostgreSQL
-* SQL
+* Node.js
+* Express.js
+* RESTful APIs
+* JWT Authentication
+* API integration
+* Environment configuration
+* Database integration
 
-<h3>Programming Languages</h3>
+### 🐳 DevOps & Deployment
 
-* JavaScript
-* Python
-* Java
-* C++
-* PHP
+Recently expanding into the deployment and infrastructure side of development:
 
-<h3>Tools & Technologies</h3>
-
-* Git & GitHub
+* Linux / Ubuntu
+* SSH
 * Docker
-* Postman
-* VS Code
-* Linux
+* Docker Compose
 * Nginx
+* Reverse Proxy
 * PM2
-* Cloudinary
-
-<h2>🌱 Currently Learning</h2>
-
-* DevOps
-* Docker & Containerization
-* CI/CD Pipelines
+* DNS
+* HTTPS / SSL concepts
+* Environment Variables
+* Application Logs
+* Backups
+* Server Security
+* GitHub Actions
+* CI/CD concepts
 * Cloud Deployment
-* AI Integration
-* System Design
 
-<h2>🎯 Interests</h2>
+---
+
+## 💻 Technology Stack
+
+### Frontend
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge\&logo=bootstrap\&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge\&logo=framer\&logoColor=white)
+
+### Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)
+
+### Mobile
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)
+
+### Databases
+
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge\&logo=mongodb\&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+
+### Programming Languages
+
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge\&logo=javascript\&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge\&logo=python\&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)
+
+### DevOps & Infrastructure
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge\&logo=ubuntu\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge\&logo=nginx\&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge\&logo=github-actions\&logoColor=white)
+![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge\&logo=pm2\&logoColor=white)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge\&logo=cloudinary\&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge\&logo=figma\&logoColor=white)
+
+---
+
+## 📦 Featured Projects
+
+### ♟️ ETHCHESS
+
+A full-stack chess club management application built with the MERN stack.
+
+**Technologies:**
+`React` `Vite` `Node.js` `Express` `MongoDB` `Docker` `Nginx`
+
+---
+
+### 💊 Pharmacy Management System
+
+A pharmacy management solution focused on helping pharmacies move from paper-based processes to digital inventory management.
+
+**Key areas:**
+
+* 📦 Product & inventory management
+* 💊 Medicine management
+* 📅 Expiry-date tracking
+* 🏪 Supplier management
+* 🧾 Purchase management
+* 📊 Stock monitoring
+* 🔐 User authentication
+
+**Technologies:**
+`React` `Node.js` `Express` `PostgreSQL` `Prisma` `Docker`
+
+---
+
+### 💳 PayVerify Ethiopia
+
+A fintech concept designed to help businesses verify Ethiopian digital payment receipts and reduce fake-payment fraud.
+
+**Architecture:**
+
+* 📱 Flutter mobile application
+* 🌐 React web dashboard
+* ⚙️ Node.js backend
+* 🗄️ Database-backed verification system
+* 👨‍💼 Admin management system
+
+---
+
+### 🏥 Hospital Management System
+
+A desktop-based hospital management application designed to manage hospital-related information and workflows.
+
+**Technologies:**
+
+`Java` `Java Swing` `MySQL`
+
+---
+
+### 🎓 Student Management System
+
+A full-stack student management application for managing student information and related data.
+
+**Technologies:**
+
+`MongoDB` `Express.js` `React` `Node.js`
+
+---
+
+## 🐳 DevOps Journey
+
+I'm actively expanding from application development into **deployment and infrastructure**.
+
+### What I've been learning:
+
+```text
+Linux / Ubuntu
+      ↓
+SSH & Server Management
+      ↓
+Node.js Deployment
+      ↓
+PM2
+      ↓
+Nginx
+      ↓
+Reverse Proxy
+      ↓
+DNS
+      ↓
+HTTPS / SSL
+      ↓
+Docker
+      ↓
+Docker Compose
+      ↓
+CI/CD
+      ↓
+Cloud Deployment
+```
+
+My goal is to understand not only how to **build applications**, but also how to **deploy, maintain, secure, and scale them**.
+
+---
+
+## 🌱 Currently Learning
+
+* 🐳 Advanced Docker & Containerization
+* 🔄 CI/CD Pipelines
+* ⚙️ GitHub Actions
+* ☁️ Cloud & VPS Deployment
+* 🏗️ System Design
+* 🌐 Production Networking
+* 🔐 Application & Server Security
+* 🤖 AI Integration
+* 🔎 OCR & Computer Vision
+* 📊 Monitoring & Logging
+
+---
+
+## 🎯 Areas of Interest
 
 * Artificial Intelligence
 * Full-Stack Development
+* DevOps & Cloud
 * Mobile Development
-* Open Source
 * Software Architecture
-* Building impactful products
+* System Design
+* Open Source
+* Developer Tools
+* FinTech
+* Business Automation
+* Building practical software products
 
-<h2>📫 Let's Connect</h2>
+---
 
-I'm always interested in collaborating on innovative projects, learning from the developer community, and contributing to open-source software.
+## 📊 GitHub Stats
 
-## 🌐 Socials:
+![](https://github-readme-stats.shion.dev/api?username=dave6088\&theme=dark\&hide_border=true\&include_all_commits=false\&count_private=false)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin\&logoColor=white)](https://linkedin.com/in/dawit-shibru-26a885323/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail\&logoColor=white)](mailto:dawitdave517@gmail.com)
+![](https://streak-stats.demolab.com/?user=dave6088\&theme=dark\&hide_border=true)
 
-# 💻 Tech Stack:
-
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge\&logo=css3\&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge\&logo=c%2B%2B\&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge\&logo=dart\&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge\&logo=html5\&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge\&logo=openjdk\&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge\&logo=kotlin\&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge\&logo=javascript\&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge\&logo=php\&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge\&logo=vercel\&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge\&logo=netlify\&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge\&logo=render\&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge\&logo=bootstrap\&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge\&logo=django\&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge\&logo=nginx\&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge\&logo=javafx\&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge\&logo=Flutter\&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge\&logo=next.js\&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge\&logo=react\&logoColor=%2361DAFB) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge\&logo=postgresql\&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge\&logo=mongodb\&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge\&logo=supabase\&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge\&logo=figma\&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge\&logo=adobe\&logoColor=white) ![CloudBees](https://img.shields.io/badge/CloudBees-1997B5&?logo=cloudbees\&logoColor=white\&style=for-the-badge) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge\&logo=git\&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge\&logo=cypress\&logoColor=058a5e)
-
-# 📊 GitHub Stats:
-
-![](https://github-readme-stats.shion.dev/api?username=dave6088\&theme=dark\&hide_border=true\&include_all_commits=false\&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=dave6088\&theme=dark\&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=dave6088\&theme=dark\&hide_border=true\&include_all_commits=false\&count_private=false\&layout=compact)
 
 ---
 
-[![](https://komarev.com/ghpvc/?username=dave6088\&icon=0\&color=0)](https://visitcount.itsvg.in)
+## 🌐 Connect With Me
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/dawit-shibru-26a885323/)
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:dawitdave517@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Build. Learn. Deploy. Improve.
+
+Thanks for visiting my profile! 🚀
+
+![Profile Views](https://komarev.com/ghpvc/?username=dave6088\&style=for-the-badge)
+
+</div>
