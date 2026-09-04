@@ -154,14 +154,6 @@ Recently expanding into the deployment and infrastructure side of development:
 
 ## 📦 Featured Projects
 
-### ♟️ ETHCHESS
-
-A full-stack chess club management application built with the MERN stack.
-
-**Technologies:**
-`React` `Vite` `Node.js` `Express` `MongoDB` `Docker` `Nginx`
-
----
 
 ### 💊 Pharmacy Management System
 
@@ -206,66 +198,8 @@ A desktop-based hospital management application designed to manage hospital-rela
 
 ---
 
-### 🎓 Student Management System
 
-A full-stack student management application for managing student information and related data.
 
-**Technologies:**
-
-`MongoDB` `Express.js` `React` `Node.js`
-
----
-
-## 🐳 DevOps Journey
-
-I'm actively expanding from application development into **deployment and infrastructure**.
-
-### What I've been learning:
-
-```text
-Linux / Ubuntu
-      ↓
-SSH & Server Management
-      ↓
-Node.js Deployment
-      ↓
-PM2
-      ↓
-Nginx
-      ↓
-Reverse Proxy
-      ↓
-DNS
-      ↓
-HTTPS / SSL
-      ↓
-Docker
-      ↓
-Docker Compose
-      ↓
-CI/CD
-      ↓
-Cloud Deployment
-```
-
-My goal is to understand not only how to **build applications**, but also how to **deploy, maintain, secure, and scale them**.
-
----
-
-## 🌱 Currently Learning
-
-* 🐳 Advanced Docker & Containerization
-* 🔄 CI/CD Pipelines
-* ⚙️ GitHub Actions
-* ☁️ Cloud & VPS Deployment
-* 🏗️ System Design
-* 🌐 Production Networking
-* 🔐 Application & Server Security
-* 🤖 AI Integration
-* 🔎 OCR & Computer Vision
-* 📊 Monitoring & Logging
-
----
 
 ## 🎯 Areas of Interest
 
@@ -281,7 +215,6 @@ My goal is to understand not only how to **build applications**, but also how to
 * Business Automation
 * Building practical software products
 
----
 
 ## 📊 GitHub Stats
 
